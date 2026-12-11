@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251401580607",
+    "project_id": "n-chat-acb34",
+    "storage_bucket": "n-chat-acb34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251401580607:android:b509b96cf547af1cb4088a",
+        "android_client_info": {
+          "package_name": "com.devtrisoft.ikova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb7EPOXKpytwuckrkqOvbOEuVCQzSZqPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
