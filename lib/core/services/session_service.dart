@@ -9,6 +9,7 @@ import 'package:flutter/foundation.dart';
 import '../config/firebase_options.dart';
 import '../crypto/signal_crypto_service.dart';
 import '../services/chat_controller.dart';
+import '../services/push_service.dart';
 import '../webrtc/directory_service.dart';
 import '../webrtc/key_directory_service.dart';
 import '../webrtc/presence_service.dart';
@@ -122,6 +123,10 @@ class SessionService {
 
     // Start listening for incoming P2P calls + Firestore messages.
     await ChatController.instance.start(uid);
+
+    // Register the FCM token for push wakes (no-op until a sender
+    // Cloud Function is deployed).
+    unawaited(PushService.instance.start(uid));
   }
 
   /// Cold-start resume for returning installs: anonymous auth and the

@@ -54,6 +54,7 @@ dependencies:
   video_player: ^2.14.1
   gal: ^3.0.1
   firebase_database: ^13.1.0
+  firebase_messaging: ^17.1.0
   firebase_app_check: ^0.5.2
   http: ^1.6.0
   shared_preferences: ^2.5.6
